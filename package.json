@@ -1,0 +1,23 @@
+{
+  "name": "dz_6",
+  "version": "1.0.0",
+  "description": "**Зачем?** Это задание закрепит понимание того, как Node.js работает под капотом (Event Loop, асинхронность), и научит строить настоящий REST API на Fastify с правильным роутингом. Без этого невозможно писать серверный код осознанно.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/tasks/fastify-basic/server.js",
+    "start:crud": "node src/tasks/fastify-crud/server.js",
+    "event-loop": "node src/tasks/event-loop/task1-order-prediction.js",
+    "io-vs-cpu": "node src/tasks/event-loop/io-vs-cpu.js",
+    "demo:cjs": "node src/tasks/modules/demo.cjs",
+    "demo:mjs": "node src/tasks/modules/demo.mjs",
+    "blocking": "node src/tasks/event-loop/blocking-server.js",
+    "worker": "node src/tasks/event-loop/worker-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "fastify": "^5.8.5"
+  }
+}
